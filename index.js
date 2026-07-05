@@ -10,6 +10,7 @@ const { SEOOptimizerAgent } = require('./agents/seo-optimizer-agent');
 const { ProductionManagementAgent } = require('./agents/production-management-agent');
 const { PublishingSchedulingAgent } = require('./agents/publishing-scheduling-agent');
 const { AnalyticsOptimizationAgent } = require('./agents/analytics-optimization-agent');
+const { JarvisAssistant } = require('./agents/jarvis-assistant');
 const { DailyAutomation } = require('./schedules/daily-automation');
 const chalk = require('chalk');
 
@@ -19,6 +20,7 @@ class YouTubeAutomationAgent {
     this.db = null;
     this.credentials = null;
     this.agents = {};
+    this.jarvis = null;
     this.app = express();
     this.isInitialized = false;
   }
@@ -47,7 +49,12 @@ class YouTubeAutomationAgent {
       // Initialize agents
       this.logger.info('Initializing agents...');
       await this.initializeAgents();
-      
+
+      // Initialize the JARVIS personal assistant
+      this.logger.info('Booting JARVIS assistant...');
+      this.jarvis = new JarvisAssistant(this.db, this.credentials);
+      await this.jarvis.initialize();
+
       // Setup API endpoints
       this.setupAPI();
       
@@ -134,6 +141,47 @@ class YouTubeAutomationAgent {
       }
     });
 
+    // ── JARVIS personal assistant ──────────────────────────────────────────
+
+    // Serve the JARVIS console
+    this.app.get('/jarvis', (req, res) => {
+      res.sendFile(path.join(__dirname, 'dashboard', 'jarvis.html'));
+    });
+
+    // Ask JARVIS anything (chat / voice transcript endpoint)
+    this.app.post('/jarvis/ask', async (req, res) => {
+      try {
+        if (!this.jarvis) return res.status(503).json({ error: 'JARVIS is not initialized' });
+        const { message } = req.body;
+        const reply = await this.jarvis.ask(message);
+        res.json(reply);
+      } catch (error) {
+        res.status(500).json({ error: error.message });
+      }
+    });
+
+    // JARVIS status + active brain
+    this.app.get('/jarvis/status', (req, res) => {
+      if (!this.jarvis) return res.status(503).json({ error: 'JARVIS is not initialized' });
+      res.json({
+        assistant: this.jarvis.name,
+        brain: this.jarvis.currentBrain(),
+        brains: this.jarvis.listBrains(),
+        knowledge: this.jarvis.brain.stats(),
+      });
+    });
+
+    // Re-index the Second Brain
+    this.app.post('/jarvis/reindex', async (req, res) => {
+      try {
+        if (!this.jarvis) return res.status(503).json({ error: 'JARVIS is not initialized' });
+        const stats = await this.jarvis.reindex();
+        res.json({ success: true, knowledge: stats });
+      } catch (error) {
+        res.status(500).json({ success: false, error: error.message });
+      }
+    });
+
     // Manual publish
     this.app.post('/publish/:contentId', async (req, res) => {
       try {
@@ -198,6 +246,7 @@ class YouTubeAutomationAgent {
       console.log(chalk.green(`\n✅ YouTube Automation Agent running on port ${PORT}`));
       console.log(chalk.gray('─'.repeat(50)));
       console.log(chalk.white('📊 Dashboard: ') + chalk.cyan(`http://localhost:${PORT}`));
+      console.log(chalk.white('🤖 JARVIS: ') + chalk.cyan(`http://localhost:${PORT}/jarvis`));
       console.log(chalk.white('🔧 API Health: ') + chalk.cyan(`http://localhost:${PORT}/health`));
       console.log(chalk.white('📅 Schedule: ') + chalk.cyan(`http://localhost:${PORT}/schedule`));
       console.log(chalk.white('📈 Analytics: ') + chalk.cyan(`http://localhost:${PORT}/analytics`));

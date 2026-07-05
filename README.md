@@ -80,6 +80,48 @@ graph LR
 
 Additional integrations: Anthropic Claude (`claude-opus-4-8`), ElevenLabs (Eleven v3 TTS), Replicate (Wan 2.7 video), local models via Ollama, any OpenAI-compatible endpoint.
 
+## JARVIS Personal Assistant
+
+A JARVIS-style personal assistant ships alongside the automation pipeline. It
+turns the agent into a conversational "second brain" you can talk to by voice
+or text, and it reuses the same multi-provider AI layer.
+
+```mermaid
+graph TD
+    U[You · voice or text] --> J[JARVIS]
+    J --> SB[Second Brain<br/>local file index + search]
+    J --> WR[Live Web Research<br/>keyless lookup]
+    J --> MB[Morning Briefing<br/>pipeline + schedule]
+    J --> HS[Hot-swap Brain<br/>GPT · Gemini · Kimi · GLM · …]
+    HS --> AI[AITextService]
+```
+
+| Capability | What it does |
+|------------|--------------|
+| **Second Brain** | Indexes your local notes/files (the `knowledge/` folder + any `JARVIS_KNOWLEDGE_DIR` paths) and grounds answers in them |
+| **Live Web Research** | Answers current questions via a keyless search backend — works out of the box |
+| **Morning Briefing** | Aggregates the date, content-pipeline status, and the week's schedule into a short spoken-style briefing |
+| **Hot-swap Brain** | Switch the underlying model/provider mid-conversation ("switch to Gemini") without a restart |
+
+Everything degrades gracefully — with no AI key configured, the local
+capabilities (Second Brain search, briefing, brain listing) still work.
+
+**Console:** open `http://localhost:3456/jarvis` for the voice/chat interface
+(arc-reactor UI, Web Speech voice input + speech output in Chrome/Edge).
+
+**CLI:**
+
+```bash
+npm run jarvis                       # interactive REPL
+npm run jarvis "brief me on today"   # one-shot command
+npm run jarvis "switch to Kimi"
+npm run jarvis "what do I know about X?"
+```
+
+Drop `.md`/`.txt`/`.json`/code files into `knowledge/` (or point
+`JARVIS_KNOWLEDGE_DIR` at existing folders) to grow the Second Brain, then
+`POST /jarvis/reindex`.
+
 ## Quick Start
 
 ```bash
@@ -201,6 +243,17 @@ curl http://localhost:3456/analytics
 
 # publish a specific content item
 curl -X POST http://localhost:3456/publish/:contentId
+
+# ask JARVIS anything (chat / voice transcript)
+curl -X POST http://localhost:3456/jarvis/ask \
+  -H "Content-Type: application/json" \
+  -d '{"message": "brief me on today"}'
+
+# JARVIS status + active brain + Second Brain stats
+curl http://localhost:3456/jarvis/status
+
+# re-index the Second Brain after adding notes
+curl -X POST http://localhost:3456/jarvis/reindex
 ```
 
 ## Production Pipeline
@@ -272,12 +325,14 @@ const contentTypes = {
 
 ```
 youtube-automation-agent/
-├── agents/          # one file per agent
+├── agents/          # one file per agent (incl. jarvis-assistant.js)
 ├── config/          # credentials, example configs
 ├── database/        # SQLite schema and access layer
 ├── data/            # generated content and assets
+├── dashboard/       # web UIs (index.html, jarvis.html console)
+├── knowledge/       # JARVIS Second Brain — drop your notes here
 ├── schedules/       # cron-based automation
-├── utils/           # AI service wrappers, logging, credential management
+├── utils/           # AI service, knowledge-base index, logging, credentials
 ├── workflows/       # daily and weekly pipeline orchestration
 ├── uploads/         # temporary upload staging
 └── index.js         # Express server + agent initialization
