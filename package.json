@@ -15,6 +15,7 @@
     "agent:production": "node agents/production-management-agent.js",
     "agent:publishing": "node agents/publishing-scheduling-agent.js",
     "agent:analytics": "node agents/analytics-optimization-agent.js",
+    "jarvis": "node agents/jarvis-assistant.js",
     "workflow:daily": "node workflows/daily-content-pipeline.js",
     "workflow:weekly": "node workflows/weekly-strategy-review.js",
     "db:init": "node database/init.js",
@@ -38,6 +39,7 @@
     "openai": "^6.0.0",
     "playwright": "^1.54.2",
     "replicate": "^1.4.0",
+    "sharp": "^0.35.3",
     "sqlite3": "^5.1.6",
     "winston": "^3.11.0"
   },

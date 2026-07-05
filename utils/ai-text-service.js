@@ -124,6 +124,76 @@ class AITextService {
   isAvailable() {
     return !!(this.client || this.gemini);
   }
+
+  // Describe the currently active "brain" (provider + model).
+  describe() {
+    return {
+      provider: this.providerName || null,
+      model: this.model || null,
+      available: this.isAvailable(),
+    };
+  }
+
+  // List every provider preset and whether a key is available in the environment.
+  listProviders() {
+    const list = Object.entries(PROVIDERS).map(([key, preset]) => ({
+      key,
+      name: preset.name,
+      models: preset.models,
+      defaultModel: preset.defaultModel,
+      envKey: preset.envKey,
+      hasKey: !!process.env[preset.envKey],
+    }));
+
+    list.push({
+      key: 'gemini',
+      name: 'Google Gemini',
+      models: ['gemini-3.5-flash', 'gemini-3.5-pro'],
+      defaultModel: 'gemini-3.5-flash',
+      envKey: 'GEMINI_API_KEY',
+      hasKey: !!process.env.GEMINI_API_KEY,
+    });
+
+    return list;
+  }
+
+  // Hot-swap the underlying brain at runtime. Throws if no key is available so
+  // callers can decide whether to surface a friendly message or hard-fail.
+  useProvider(providerKey, { apiKey, model } = {}) {
+    if (providerKey === 'gemini') {
+      const key = apiKey || process.env.GEMINI_API_KEY;
+      if (!key) {
+        throw new Error('No API key for Google Gemini. Set GEMINI_API_KEY.');
+      }
+      this.client = null;
+      this._initGemini(key, model);
+      return this.describe();
+    }
+
+    const preset = PROVIDERS[providerKey];
+    if (!preset) {
+      throw new Error(`Unknown provider "${providerKey}". Available: ${Object.keys(PROVIDERS).join(', ')}, gemini`);
+    }
+
+    const key = apiKey || process.env[preset.envKey];
+    if (!key) {
+      throw new Error(`No API key for ${preset.name}. Set ${preset.envKey}.`);
+    }
+
+    this.gemini = null;
+    this._initOpenAICompatible(preset, key, model);
+    return this.describe();
+  }
+
+  // Swap only the model while keeping the active provider.
+  useModel(model) {
+    if (!this.isAvailable()) {
+      throw new Error('No active brain to change the model on');
+    }
+    this.model = model;
+    this.logger.info(`Model switched to ${model} (${this.providerName})`);
+    return this.describe();
+  }
 }
 
 module.exports = { AITextService, PROVIDERS };

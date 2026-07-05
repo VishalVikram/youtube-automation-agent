@@ -19,6 +19,7 @@ class SystemTest {
       { name: 'Logger System', test: () => this.testLogger() },
       { name: 'Directory Structure', test: () => this.testDirectories() },
       { name: 'Agent Loading', test: () => this.testAgentLoading() },
+      { name: 'JARVIS Assistant', test: () => this.testJarvis() },
       { name: 'Configuration Files', test: () => this.testConfiguration() }
     ];
 
@@ -132,6 +133,44 @@ class SystemTest {
     }
 
     this.logger.info('Agent loading test completed successfully');
+  }
+
+  async testJarvis() {
+    const { JarvisAssistant } = require('./agents/jarvis-assistant');
+    const { KnowledgeBase } = require('./utils/knowledge-base');
+
+    // Second Brain indexing + search should work with no external services.
+    const kb = new KnowledgeBase();
+    const stats = await kb.index();
+    if (typeof stats.documents !== 'number') {
+      throw new Error('KnowledgeBase failed to report document count');
+    }
+
+    // Boot JARVIS in local-only mode (no db/credentials) and exercise routing.
+    const jarvis = new JarvisAssistant();
+    await jarvis.initialize();
+
+    const status = await jarvis.ask('status');
+    if (status.intent !== 'status') {
+      throw new Error(`Expected 'status' intent, got '${status.intent}'`);
+    }
+
+    const briefing = await jarvis.ask('brief me on today');
+    if (briefing.intent !== 'briefing' || !briefing.text) {
+      throw new Error('Briefing intent did not return text');
+    }
+
+    const swap = await jarvis.ask('switch to Gemini');
+    if (swap.intent !== 'brain-swap') {
+      throw new Error(`Expected 'brain-swap' intent, got '${swap.intent}'`);
+    }
+
+    const knowledge = await jarvis.ask('what do I know about JARVIS capabilities?');
+    if (!knowledge.text) {
+      throw new Error('Knowledge query returned no text');
+    }
+
+    this.logger.info('JARVIS assistant test completed successfully');
   }
 
   async testConfiguration() {
