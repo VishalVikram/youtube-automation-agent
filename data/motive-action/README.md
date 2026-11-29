@@ -1,4 +1,4 @@
-# Motive Action: 30-Day Shorts Pack
+# MotiveAction: 30-Day Shorts Pack
 
 Each Short follows the formula from the reference video (Twistale, *Why Did the Wolves Stop Coming?*, 1.2M views):
 
@@ -84,7 +84,7 @@ Who's the bell ringer in your life? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** invisible value, gratitude, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** invisible value, gratitude, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 2: Why Was Only One Tree Left Standing?
 
@@ -114,7 +114,7 @@ What drought made you stronger? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** resilience, hard times, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** resilience, hard times, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 3: Why Did the Loudest Frog Get Eaten First?
 
@@ -144,7 +144,7 @@ Are you the loud frog or the quiet one? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** listening, humility, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** listening, humility, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 4: Why Did the Richest Crow Starve?
 
@@ -174,7 +174,7 @@ What are you collecting right now? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** status, money mindset, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** status, money mindset, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 5: Why Did the King Choose the Broken Bowl?
 
@@ -204,7 +204,7 @@ What broke you and made you stronger? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** scars, self worth, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** scars, self worth, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 6: Why Did the Old Man Build a Bridge He'd Never Cross?
 
@@ -234,7 +234,7 @@ Who built a bridge for you? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** legacy, kindness, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** legacy, kindness, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 7: Why Couldn't the Lion Beat Four Buffalo?
 
@@ -264,7 +264,7 @@ Who's in your herd? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** loyalty, friendship, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** loyalty, friendship, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 8: Why Did the Monk Give Away His Flame?
 
@@ -294,7 +294,7 @@ Who lit your candle? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** generosity, teaching, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** generosity, teaching, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 9: Why Did the King Put a Boulder in the Road?
 
@@ -324,7 +324,7 @@ What boulder are you walking around? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** obstacles, opportunity, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** obstacles, opportunity, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 10: Why Did the Fastest Horse Never Win?
 
@@ -354,7 +354,7 @@ What are you being consistent with? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** consistency, discipline, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** consistency, discipline, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 11: Why Did the Master Make Him Carve 1,000 Birds?
 
@@ -384,7 +384,7 @@ What's your thousand birds? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** practice, mastery, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** practice, mastery, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 12: Why Did the Fox Never Make It Home?
 
@@ -414,7 +414,7 @@ What shortcut almost cost you? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** shortcuts, patience, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** shortcuts, patience, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 13: Why Did the Master Keep Pouring Tea?
 
@@ -444,7 +444,7 @@ When was the last time you admitted you were wrong? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** humility, learning, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** humility, learning, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 14: Why Did the Tiny Firefly Lead Everyone Home?
 
@@ -474,7 +474,7 @@ Who needs your light right now? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** keep going, purpose, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** keep going, purpose, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 15: Why Did the Merchant Keep the Slowest Camel?
 
@@ -504,7 +504,7 @@ What slow thing in your life is actually saving you? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** hidden value, patience, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** hidden value, patience, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 16: Why Do Crabs Pull Each Other Down?
 
@@ -534,7 +534,7 @@ Who tried to pull you back? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** haters, environment, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** haters, environment, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 17: Why Couldn't the Monkey Escape?
 
@@ -564,7 +564,7 @@ What do you need to let go of? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** letting go, freedom, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** letting go, freedom, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 18: Why Did the Butterfly Never Fly?
 
@@ -594,7 +594,7 @@ What struggle made you who you are? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** struggle, growth, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** struggle, growth, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 19: Why Did the King's Ring Make Him Cry?
 
@@ -624,7 +624,7 @@ What are you going through that will pass? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** hope, perspective, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** hope, perspective, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 20: Why Did the Blind Man Carry a Lamp?
 
@@ -654,7 +654,7 @@ Who's lighting the way for you? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** kindness, wisdom, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** kindness, wisdom, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 21: Why Did the Carpenter Regret His Final House?
 
@@ -684,7 +684,7 @@ What are you building right now? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** integrity, work ethic, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** integrity, work ethic, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 22: Why Didn't the Elephant Break the Rope?
 
@@ -714,7 +714,7 @@ What belief is still holding you? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** mindset, beliefs, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** mindset, beliefs, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 23: Why Did the Rock Break on the 101st Hit?
 
@@ -744,7 +744,7 @@ What hit are you on? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** persistence, never give up, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** persistence, never give up, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 24: Why Did the Captain Fill His Ship With Rocks?
 
@@ -774,7 +774,7 @@ What weight is keeping you steady? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** responsibility, stability, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** responsibility, stability, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 25: Why Do Geese Fly in a V?
 
@@ -804,7 +804,7 @@ Who flies with you? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** teamwork, friendship, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** teamwork, friendship, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 26: Why Did the Gardener Destroy His Best Rose Bush?
 
@@ -834,7 +834,7 @@ What did life cut away from you? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** growth, loss, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** growth, loss, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 27: Why Did the Master Pour Salt in the Lake?
 
@@ -864,7 +864,7 @@ Are you a glass or a lake? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** pain, perspective, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** pain, perspective, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 28: Why Did the Lion Bow to a Mouse?
 
@@ -894,7 +894,7 @@ Who helped you when you didn't expect it? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** respect, kindness, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** respect, kindness, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 29: Why Does One Bird Sing Before Sunrise?
 
@@ -924,7 +924,7 @@ What are you singing for before the sunrise? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** faith, hope, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** faith, hope, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
 
 ## Day 30: Why Did the Climber Turn Back 100 Meters From the Top?
 
@@ -954,4 +954,4 @@ When did quitting save your life? 👇
 #motivation #lifelessons #storytime #shorts #motiveaction
 ```
 
-**Tags:** ego, wisdom, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motive action
+**Tags:** ego, wisdom, motivation, motivational story, life lessons, short story, moral story, animated story, shorts, motiveaction
